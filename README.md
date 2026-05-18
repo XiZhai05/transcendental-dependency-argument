@@ -1,2 +1,3 @@
 # transcendental-dependency-argument
 A philosophical and theological project on the ultimate grounding of meaning, reason, morality, and beauty.
+This project explores the foundational conditions of human thought and value. It asks whether logic, morality, and meaning can exist independently, or whether they presuppose a transcendent ground.
